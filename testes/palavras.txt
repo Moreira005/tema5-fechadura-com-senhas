@@ -1,0 +1,33 @@
+# 1. Palavras Obrigatórias (8 casos)
+1213        | aceita
+121213      | aceita
+11213       | aceita
+12123       | rejeita
+12131213    | aceita
+1214        | rejeita
+112121213   | aceita
+121         | rejeita
+
+# 2. Palavras Próprias - Aceitas (10 casos)
+01213       | aceita
+99991213    | aceita
+12141213    | aceita
+1231213     | aceita
+1211213     | aceita
+11111213    | aceita
+121301213   | aceita
+1213121213  | aceita
+45678901213 | aceita
+3121121213  | aceita
+
+# 3. Palavras Próprias - Rejeitadas (10 casos)
+EPSILON     | rejeita
+1           | rejeita
+12          | rejeita
+12130       | rejeita
+12131       | rejeita
+1213121     | rejeita
+0000        | rejeita
+1213a       | rejeita
+a1213       | rejeita
+12#13       | rejeita
