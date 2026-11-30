@@ -55,3 +55,16 @@ python src/automato.py
 ```bash
 python3 src/automato.py
 ```
+
+### Estrutura do Projeto
+
+- **`docs/`**
+  - `diagrama-automato.png`: Representação visual do AFD (desenhado no draw.io), mostrando todos os estados, transições e agrupamentos lógicos de símbolos.
+  - `relatorio-automato.pdf`: Relatório completo (6 páginas) contendo a modelagem, definição formal do AFD, testes e limitações/decisões de implementação.
+- **`src/`**
+  - `automato.py`: Código-fonte principal que contém a lógica da máquina de estados. Lê os caracteres um a um, processa as transições da tabela e decide a aceitação da palavra, sem utilizar bibliotecas de expressões regulares.
+- **`testes/`**
+  - `palavras.txt`: Arquivo contendo as 28 palavras de teste (as obrigatórias do Tema 5 e as de borda elaboradas pelo nosso grupo), acompanhadas de seus respectivos vereditos esperados.
+  - `script_teste.py`: Script de automação que processa o arquivo `palavras.txt` em lote, executando cada palavra no autômato e validando se o resultado obtido corresponde ao esperado.
+- **`.gitignore`**: Arquivo de configuração do Git para ignorar arquivos temporários ou desnecessários no controle de versão.
+- **`README.md`**: Este arquivo com as instruções de execução e informações sobre o projeto.

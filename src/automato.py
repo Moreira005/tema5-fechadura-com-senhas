@@ -11,7 +11,7 @@ Sigma = {"0", "1", "2", "3", "4", "5", "6", "7", "8", "9"}
 # Estado Inicial (q0)
 q0 = "q0"
 
-# Conjunto de Estados Finais (F)
+# Estado Final (F)
 F = {"q4"}
 
 # Significado formal de cada estado (quantos dígitos da senha já casaram)
@@ -25,7 +25,6 @@ SIGNIFICADO_ESTADOS = {
 }
 
 # Função de Transição (delta : Q x Sigma -> Q)
-# Inicializamos todas as transições de q0..q4 levando para 'q0' e todas as transições de 'poco' permanecendo em 'poco'.
 delta = {
     "q0": {s: "q0" for s in Sigma},
     "q1": {s: "q0" for s in Sigma},
@@ -35,7 +34,6 @@ delta = {
     "poco": {s: "poco" for s in Sigma},
 }
 
-# Preenchimento explícito das transições de avanço e recuo (Janela de Sufixo)
 # A partir de q0 ('nada útil'):
 delta["q0"]["1"] = "q1"
 
