@@ -124,7 +124,7 @@ if __name__ == "__main__":
         print("  TEMA 5: FECHADURA COM SENHA  ")
         print("=================================================================")
         print(
-            "Digite uma sequência de dígitos inteiros positivos e pressione ENTER para testar."
+            "Digite uma sequência de dígitos (0 a 9) e pressione ENTER para testar."
         )
         print("Para testar a palavra vazia (ε), apenas pressione ENTER.")
         print("Digite 'sair' para encerrar o programa.\n")

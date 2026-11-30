@@ -4,11 +4,11 @@
 
 ### Integrantes do Grupo
 
-- Arthur Gomes de Albuquerque
+- Arthur Gomes de Albuquerque Labbê
 - Gabriel Arthur Andrade da Silva
 - Gustavo Moreira de Queiroz
 - Joelson dos Santos Mendonça Junior
-- Saulo Contreras de Assis
+- Saulo Contrêras de Assis
 
 ---
 
@@ -40,8 +40,6 @@ python3 testes/script_teste.py
 
 #### 2. Executar o autômato manualmente (Modo Interativo)
 
-2. Executar o autômato manualmente (Modo Interativo)
-
 Este comando inicia o programa interativo para você digitar sequências e visualizar o passo a passo detalhado de quantos dígitos casaram a cada símbolo:
 
 **WINDOWS:**
@@ -59,8 +57,8 @@ python3 src/automato.py
 ### Estrutura do Projeto
 
 - **`docs/`**
-  - `diagrama-automato.png`: Representação visual do AFD (desenhado no draw.io), mostrando todos os estados, transições e agrupamentos lógicos de símbolos.
-  - `relatorio-automato.pdf`: Relatório completo (6 páginas) contendo a modelagem, definição formal do AFD, testes e limitações/decisões de implementação.
+  - `diagrama.png`: Representação visual do AFD, mostrando todos os estados, transições e agrupamentos lógicos de símbolos.
+  - `relatorio.pdf`: Relatório completo (6 páginas) contendo a modelagem, definição formal do AFD, diagrama, testes, limitações/decisões e expressão regular equivalente.
 - **`src/`**
   - `automato.py`: Código-fonte principal que contém a lógica da máquina de estados. Lê os caracteres um a um, processa as transições da tabela e decide a aceitação da palavra, sem utilizar bibliotecas de expressões regulares.
 - **`testes/`**
