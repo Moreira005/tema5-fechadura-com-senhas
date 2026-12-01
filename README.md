@@ -8,7 +8,7 @@
 - Gabriel Arthur Andrade da Silva
 - Gustavo Moreira de Queiroz
 - Joelson dos Santos Mendonça Junior
-- Saulo Contrêras de Assis
+- Saulo Contreras de Assis
 
 ---
 
